@@ -1,0 +1,10 @@
+file_format: "1"
+id: redox_supermini
+name: Redox SuperMini
+type: shield
+requires: [pro_micro]
+features:
+  - keys
+siblings:
+  - redox_supermini_left
+  - redox_supermini_right
